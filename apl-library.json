@@ -1,0 +1,20 @@
+{
+  "name": "sound_rs",
+  "package": "sound-rs",
+  "version": "1.0.0",
+  "title": "مكتبة sound_rs للغة APL",
+  "description": "مكتبة sound_rs للغة APL. كلمات عربية للغة APL تلف حزمة sound_rs.",
+  "entry": "sound_rs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sound-rs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sound_rs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sound_rs"
+}
